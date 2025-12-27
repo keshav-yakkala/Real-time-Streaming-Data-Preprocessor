@@ -1,0 +1,30 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "properties": {
+    "UserID": {
+      "type": [
+        "string",
+        "integer"
+      ]
+    },
+    "Age": {
+      "type": [
+        "string",
+        "integer"
+      ]
+    },
+    "Timestamp": {
+      "type": "string"
+    },
+    "Country": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "UserID",
+    "Age",
+    "Timestamp",
+    "Country"
+  ]
+}

@@ -1,0 +1,12 @@
+kafka:
+  bootstrap_servers: "localhost:9092"
+  input_topic: "raw_events"
+  output_topic: "processed_events"
+  consumer_group: "preprocessor_group"
+
+processing:
+  batch_size: 100
+  schema_path: "schemas/event_schema.json"
+
+logging:
+  level: "INFO"
